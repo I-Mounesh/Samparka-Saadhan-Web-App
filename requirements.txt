@@ -1,0 +1,14 @@
+# Streamlit web framework
+streamlit==1.33.0
+
+# SQLite is built into Python, so no package needed.
+# We use hashlib + datetime from Python standard library (no installation)
+
+# For data handling (optional but useful)
+pandas==2.2.0
+
+# Required for base64 encoding support (already included in Python)
+# No external package needed
+
+# If your app uses background images or local file reading, these libraries are still built-in.
+
